@@ -1,12 +1,12 @@
 {
-  "version": "1.0.18",
-  "versionCode": 19,
+  "version": "1.0.19",
+  "versionCode": 20,
   "package": "com.tomonana.app",
   "filename": "tomonana.apk",
-  "sizeBytes": 156569124,
-  "sha256": "6ae5087e0829dbd7d82d26d39202e8c0c7eaeb94fa13591957b1d64264d770c0",
+  "sizeBytes": 156581352,
+  "sha256": "7ffdb20bd10d60669497e81734fe8ab3b4288e9c1770ff3ee1d929f0203fd8e8",
   "minimumAndroid": "7.0",
-  "downloadUrl": "https://github.com/kembo-dev/tomonana-downloads/releases/download/v1.0.18/tomonana.apk",
+  "downloadUrl": "https://github.com/kembo-dev/tomonana-downloads/releases/download/v1.0.19/tomonana.apk",
   "latestDownloadUrl": "https://github.com/kembo-dev/tomonana-downloads/releases/latest/download/tomonana.apk",
   "siteUrl": "https://kembo-dev.github.io/tomonana-downloads/",
   "certificateSha256": "9f911a089f2e564eaf6a828090e6688d8e57b3c3135dae1d1690900dc26d9439"
